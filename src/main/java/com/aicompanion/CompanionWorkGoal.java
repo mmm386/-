@@ -61,7 +61,7 @@ public class CompanionWorkGoal extends Goal {
     }
 
     @Override
-    public boolean canContinue() {
+    public boolean canContinueToUse() {
         return canUse();
     }
 
