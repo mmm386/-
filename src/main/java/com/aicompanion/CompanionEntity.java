@@ -96,7 +96,7 @@ public class CompanionEntity extends PathfinderMob {
         }
 
         @Override
-        public boolean canContinue() {
+        public boolean canContinueToUse() {
             Player o = getOwner();
             return task == Task.FOLLOW && o != null && getTarget() == null && distanceToSqr(o) > 6.25D;
         }
